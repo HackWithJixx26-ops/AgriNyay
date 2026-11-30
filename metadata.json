@@ -1,0 +1,6 @@
+{
+  "name": "AgriNyay",
+  "description": "Real-time agricultural market insights and transparent crop bidding platform empowering farmers with fair prices.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
